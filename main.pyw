@@ -3,11 +3,6 @@ import os
 import time
 from tkinter import messagebox
 
-if not os.path.exists(rf'C:\\Windows\\Fonts\\'):
-    os.system('copy "ArchivoBlack-Regular.ttf" "C:\\Windows\\Fonts\\"')
-    
-
-
 ctk.set_appearance_mode('dark')
 
 rep = ''
